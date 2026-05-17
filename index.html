@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>La Cantine – Chalon-sur-Saône</title>
+  <meta name="description" content="La Cantine – Pizzas, Tacos, Burgers, Sandwichs. Livraison à Chalon-sur-Saône."/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/home.css"/>
+  <script>(function(){var t=localStorage.getItem('lc_theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="logo"><span class="la">La </span><span class="name">Cantine</span></a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html" class="active" data-i18n="nav.home">Accueil</a></li>
+        <li><a href="pages/menu.html" data-i18n="nav.menu">Menu</a></li>
+        <li><a href="pages/about.html" data-i18n="nav.about">À propos</a></li>
+        <li><a href="pages/contact.html" data-i18n="nav.contact">Contact</a></li>
+        <li><a href="pages/menu.html" class="nav-cta" data-i18n="nav.order">Commander</a></li>
+      </ul>
+    </nav>
+    <div class="header-controls">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <span class="icon-dark"><span class="material-icons-round">dark_mode</span></span><span class="icon-light"><span class="material-icons-round">light_mode</span></span>
+      </button>
+      <button class="hamburger" aria-label="Menu" id="burger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobileNav">
+  <a href="index.html" data-i18n="nav.home">Accueil</a>
+  <a href="pages/menu.html" data-i18n="nav.menu">Menu</a>
+  <a href="pages/about.html" data-i18n="nav.about">À propos</a>
+  <a href="pages/contact.html" data-i18n="nav.contact">Contact</a>
+  <a href="pages/menu.html" class="nav-cta" style="border:none;padding:0;" data-i18n="nav.order">Commander</a>
+</nav>
+
+<!-- =====================================================================
+  HERO
+  📹 VIDÉO : mettez votre fichier vidéo ici → images/hero-video.mp4
+              Il remplace automatiquement l'animation canvas.
+  ===================================================================== -->
+<section class="hero" id="hero">
+  <div class="hero-bg-layer">
+    <canvas id="hero3dCanvas"></canvas>
+    <video id="heroVideo" autoplay muted loop playsinline>
+      <source src="images/hero-video.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-content section-wrap">
+    <div class="hero-left">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-dot"></span>
+        <span data-i18n="hero.tag">Ouvert jusqu'à 04h00 · Chalon-sur-Saône</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="ht-line" data-i18n="hero.line1">Une cuisine</span>
+        <em class="ht-accent" data-i18n="hero.line2">généreuse</em>
+        <span class="ht-line" data-i18n="hero.line3">livrée chez vous.</span>
+      </h1>
+      <p class="hero-sub" data-i18n="hero.sub">Pizzas artisanales, tacos généreux, burgers savoureux, pâtes maison et spécialités tunisiennes.</p>
+      <div class="hero-actions">
+        <a href="pages/menu.html" class="btn-primary" data-i18n="hero.cta1">Voir la carte</a>
+        <a href="pages/contact.html" class="btn-ghost" data-i18n="hero.cta2"><span class="material-icons-round" style="font-size:1rem;vertical-align:middle;margin-right:4px;">location_on</span>Nous trouver</a>
+      </div>
+      <div class="hero-delivery">
+        <span class="hd-label" data-i18n="hero.delivery">Disponible sur</span>
+        <div class="hd-pills">
+          <span>Deliveroo</span><span>Uber Eats</span><span>Just Eat</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-stats-panel">
+        <div class="hsp-item">
+          <div class="hsp-num">25<sup>+</sup></div>
+          <div class="hsp-label" data-i18n="stat.pizzas">Pizzas</div>
+        </div>
+        <div class="hsp-divider"></div>
+        <div class="hsp-item fire">
+          <div class="hsp-num">100<sup>%</sup></div>
+          <div class="hsp-label" data-i18n="stat.homemade">Fait maison</div>
+        </div>
+        <div class="hsp-divider"></div>
+        <div class="hsp-item">
+          <div class="hsp-num">4<sup>h</sup></div>
+          <div class="hsp-label" data-i18n="stat.close">du matin</div>
+        </div>
+        <div class="hsp-divider"></div>
+        <div class="hsp-item">
+          <div class="hsp-num">3</div>
+          <div class="hsp-label" data-i18n="stat.platforms">Plateformes</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- TICKER BAND -->
+<div class="ticker-wrap">
+  <div class="ticker-track" aria-hidden="true">
+    <span><span class="material-icons-round tk-icon">local_pizza</span>Pizzas</span><span class="tk-dot">·</span>
+    <span><span class="material-icons-round tk-icon">lunch_dining</span>Tacos</span><span class="tk-dot">·</span>
+    <span><span class="material-icons-round tk-icon">lunch_dining</span>Burgers</span><span class="tk-dot">·</span>
+    <span><span class="material-icons-round tk-icon">kebab_dining</span>Sandwichs</span><span class="tk-dot">·</span>
+    <span><span class="material-icons-round tk-icon">ramen_dining</span>Pâtes</span><span class="tk-dot">·</span>
+    <span><span class="material-icons-round tk-icon">egg</span>Ojjas</span><span class="tk-dot">·</span>
+    <span><span class="material-icons-round tk-icon">icecream</span>Desserts</span><span class="tk-dot">·</span>
+    <span><span class="material-icons-round tk-icon">bakery_dining</span>Paninis</span><span class="tk-dot">·</span>
+    <span><span class="material-icons-round tk-icon">local_pizza</span>Pizzas</span><span class="tk-dot">·</span>
+    <span><span class="material-icons-round tk-icon">lunch_dining</span>Tacos</span><span class="tk-dot">·</span>
+    <span><span class="material-icons-round tk-icon">lunch_dining</span>Burgers</span><span class="tk-dot">·</span>
+    <span><span class="material-icons-round tk-icon">kebab_dining</span>Sandwichs</span><span class="tk-dot">·</span>
+    <span><span class="material-icons-round tk-icon">ramen_dining</span>Pâtes</span><span class="tk-dot">·</span>
+    <span><span class="material-icons-round tk-icon">egg</span>Ojjas</span><span class="tk-dot">·</span>
+    <span><span class="material-icons-round tk-icon">icecream</span>Desserts</span><span class="tk-dot">·</span>
+    <span><span class="material-icons-round tk-icon">bakery_dining</span>Paninis</span><span class="tk-dot">·</span>
+  </div>
+</div>
+
+<!-- =====================================================================
+  CATEGORIES — Big editorial grid
+  📌 IMAGES catégories : placez images/cat-pizzas.jpeg etc.
+     Remplacez <div class="feat-img-ph"><span class="material-icons-round">local_pizza</span></div> par <img src="images/cat-pizzas.jpeg">
+  ===================================================================== -->
+<section class="featured-section">
+  <div class="section-wrap">
+    <div class="feat-header reveal">
+      <div>
+        <span class="section-label" data-i18n="cat.eyebrow">Notre carte</span>
+        <h2 class="section-title">Choisissez votre <span>envie</span></h2>
+      </div>
+      <a href="pages/menu.html" class="btn-secondary" data-i18n="cat.all">Voir tout →</a>
+    </div>
+    <div class="feat-grid">
+      <a href="pages/menu.html?cat=pizzas" class="feat-card feat-big reveal">
+        <div class="feat-img">
+          <img src="images/cat-pizzas.jpg" alt="Pizzas">
+          <div class="feat-img-ph"><span class="material-icons-round">local_pizza</span></div>
+        </div>
+        <div class="feat-body">
+          <div class="feat-name">Pizzas</div>
+          <div class="feat-meta">23 recettes · Dès 6€</div>
+        </div>
+      </a>
+   <a href="pages/menu.html?cat=tacos" class="feat-card reveal">
+    <div class="feat-img">
+      <img src="images/cat-tacos.jpg" alt="Tacos">
+      <div class="feat-img-ph">
+        <span class="material-icons-round">lunch_dining</span>
+      </div>
+    </div>
+    <div class="feat-body">
+      <div class="feat-name">Tacos</div>
+      <div class="feat-meta">11 recettes · Dès 5€</div>
+    </div>
+  </a>
+
+  <!-- BURGERS -->
+  <a href="pages/menu.html?cat=burgers" class="feat-card reveal">
+    <div class="feat-img">
+      <img src="images/cat-burgers.jpg" alt="Burgers">
+      <div class="feat-img-ph">
+        <span class="material-icons-round">lunch_dining</span>
+      </div>
+    </div>
+    <div class="feat-body">
+      <div class="feat-name">Burgers</div>
+      <div class="feat-meta">6 recettes · Dès 2€</div>
+    </div>
+  </a>
+
+  <!-- SANDWICHS -->
+  <a href="pages/menu.html?cat=sandwichs" class="feat-card reveal">
+    <div class="feat-img">
+      <img src="images/cat-sandwichs.jpg" alt="Sandwichs">
+      <div class="feat-img-ph">
+        <span class="material-icons-round">kebab_dining</span>
+      </div>
+    </div>
+    <div class="feat-body">
+      <div class="feat-name">Sandwichs</div>
+      <div class="feat-meta">8 recettes · Dès 5€</div>
+    </div>
+  </a>
+
+  <!-- PATES -->
+  <a href="pages/menu.html?cat=pates" class="feat-card feat-wide reveal">
+    <div class="feat-img">
+      <img src="images/cat-pates.jpg" alt="Pâtes">
+      <div class="feat-img-ph">
+        <span class="material-icons-round">ramen_dining</span>
+      </div>
+    </div>
+    <div class="feat-body">
+      <div class="feat-name">Pâtes & Ojjas</div>
+      <div class="feat-meta">11 recettes · Dès 6€</div>
+    </div>
+  </a>
+
+  <!-- DESSERTS -->
+  <a href="pages/menu.html?cat=desserts" class="feat-card reveal">
+    <div class="feat-img">
+      <img src="images/cat-desserts.jpg" alt="Desserts">
+      <div class="feat-img-ph">
+        <span class="material-icons-round">icecream</span>
+      </div>
+    </div>
+    <div class="feat-body">
+      <div class="feat-name">Desserts</div>
+      <div class="feat-meta">8 options · Dès 1€</div>
+    </div>
+  </a>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section">
+  <div class="section-wrap">
+    <div class="gal-header reveal">
+      <div>
+        <span class="section-label" data-i18n="gal.label">En images</span>
+        <h2 class="section-title">Nos <span>plats</span></h2>
+        <div class="section-divider"></div>
+      </div>
+      <p class="gal-sub reveal" data-i18n="gal.sub">Des photos prises directement dans notre cuisine.</p>
+    </div>
+    <div class="gal-filters reveal" id="galFilters">
+      <button class="gal-btn active" data-cat="all" data-i18n="gal.all">Tout</button>
+      <button class="gal-btn" data-cat="pizzas"><span class="material-icons-round tk-icon">local_pizza</span>Pizzas</button>
+      <button class="gal-btn" data-cat="tacos"><span class="material-icons-round tk-icon">lunch_dining</span>Tacos</button>
+      <button class="gal-btn" data-cat="burgers"><span class="material-icons-round tk-icon">lunch_dining</span>Burgers</button>
+      <button class="gal-btn" data-cat="sandwichs"><span class="material-icons-round tk-icon">kebab_dining</span>Sandwichs</button>
+      <button class="gal-btn" data-cat="desserts"><span class="material-icons-round tk-icon">icecream</span>Desserts</button>
+      <button class="gal-btn" data-cat="tunisie"><span class="material-icons-round">restaurant</span>Tunisienne</button>
+      <button class="gal-btn" data-cat="autres">Autres</button>
+    </div>
+    <div class="gal-grid" id="galGrid"></div>
+    <div class="gallery-guide" id="galleryGuide">
+      <div class="guide-icon"><span class="material-icons-round">folder_open</span></div>
+      <h3>Ajoutez vos photos</h3>
+      <p>Placez vos photos dans le dossier <code>images/</code> et déclarez-les dans <code>js/gallery.js</code></p>
+      <div class="guide-examples">
+        <code>pizzas-marguerita.jpeg</code>
+        <code>tacos-classico.jpeg</code>
+        <code>burgers-chicken.jpeg</code>
+        <code>desserts-tiramisu.jpeg</code>
+      </div>
+    </div>
+    <div class="gal-lightbox" id="galLightbox">
+      <button class="lb-close" id="lbClose">✕</button>
+      <button class="lb-prev" id="lbPrev">‹</button>
+      <div class="lb-content"><img id="lbImg" src="" alt=""><div class="lb-caption" id="lbCaption"></div></div>
+      <button class="lb-next" id="lbNext">›</button>
+    </div>
+  </div>
+</section>
+
+<!-- PROMISES -->
+<section class="promise-section">
+  <div class="section-wrap">
+    <div class="promise-grid">
+      <div class="promise-item reveal"><div class="pi-icon"><span class="material-icons-round">schedule</span></div><div class="pi-title" data-i18n="prom1.title">Ouvert tard</div><div class="pi-desc" data-i18n="prom1.desc">7h00 – 4h00 · Toute la semaine</div></div>
+      <div class="promise-item reveal"><div class="pi-icon"><span class="material-icons-round">soup_kitchen</span></div><div class="pi-title" data-i18n="prom2.title">Fait maison</div><div class="pi-desc" data-i18n="prom2.desc">Cuisine préparée chaque jour</div></div>
+      <div class="promise-item reveal"><div class="pi-icon"><span class="material-icons-round">delivery_dining</span></div><div class="pi-title" data-i18n="prom3.title">Livraison rapide</div><div class="pi-desc" data-i18n="prom3.desc">Deliveroo · Uber Eats · Just Eat</div></div>
+      <div class="promise-item reveal"><div class="pi-icon"><span class="material-icons-round">public</span></div><div class="pi-title" data-i18n="prom4.title">Saveurs du monde</div><div class="pi-desc" data-i18n="prom4.desc">Cuisine franco-tunisienne et plus</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROMO BAND -->
+<section class="promo-band">
+  <div class="section-wrap promo-inner">
+    <div class="promo-left reveal">
+      <div class="promo-tag"><span class="material-icons-round" style="font-size:0.9rem;vertical-align:middle;margin-right:4px;">redeem</span>Offre spéciale</div>
+      <h2 class="promo-title">3 pizzas moyennes<br><em>à partir de 15€</em></h2>
+      <p class="promo-sub">La pizza moyenne à 6€ — les 3 pour seulement 15€.</p>
+      <a href="pages/menu.html?cat=pizzas" class="btn-primary">Voir les pizzas →</a>
+    </div>
+    <div class="promo-right reveal">
+      <div class="promo-card"><div class="pc-icon"><span class="material-icons-round">schedule</span></div><div class="pc-text">Ouvert <strong>7j/7</strong><br>de <strong>07h00 à 04h00</strong></div></div>
+      <div class="promo-card accent"><div class="pc-icon"><span class="material-icons-round">phone</span></div><div class="pc-text"><a href="tel:0956640657"><strong>09 566 406 57</strong></a><br><a href="tel:0746501724">07 46 50 17 24</a></div></div>
+      <div class="promo-card"><div class="pc-icon"><span class="material-icons-round">location_on</span></div><div class="pc-text"><strong>53 Av. Boucicaut</strong><br>71100 Chalon-sur-Saône</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="section-wrap cta-inner">
+    <div class="reveal">
+      <h2 class="cta-title" data-i18n="cta.title">Envie d'un bon repas ce soir ?</h2>
+      <p data-i18n="cta.sub">Consultez notre carte complète et commandez en quelques clics.</p>
+    </div>
+    <a href="pages/menu.html" class="btn-primary reveal" data-i18n="cta.btn">Voir la carte complète →</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="logo"><span class="la">La </span><span class="name">Cantine</span></div>
+      <p data-i18n="footer.tagline">Une cuisine généreuse au cœur de Chalon-sur-Saône. Ouverts jusqu'à 04h00, tous les jours.</p>
+      <div class="delivery-pills" style="margin-top:1.2rem;">
+        <span class="delivery-pill">Deliveroo</span>
+        <span class="delivery-pill">Uber Eats</span>
+        <span class="delivery-pill">Just Eat</span>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <a href="index.html" data-i18n="nav.home">Accueil</a>
+      <a href="pages/menu.html" data-i18n="nav.menu">Menu</a>
+      <a href="pages/about.html" data-i18n="nav.about">À propos</a>
+      <a href="pages/contact.html" data-i18n="nav.contact">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Notre carte</h4>
+      <a href="pages/menu.html?cat=pizzas">Pizzas</a>
+      <a href="pages/menu.html?cat=tacos">Tacos</a>
+      <a href="pages/menu.html?cat=burgers">Burgers</a>
+      <a href="pages/menu.html?cat=pates">Pâtes & Ojjas</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p>53 Av. Boucicaut<br>71100 Chalon-sur-Saône</p>
+      <a href="tel:0956640657">09 566 406 57</a>
+      <a href="tel:0746501724">07 46 50 17 24</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 La Cantine – Chalon-sur-Saône</span>
+    <span>Tous droits réservés</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/hero3d.js"></script>
+<script src="js/i18n.js"></script>
+</body>
+</html>

@@ -1,0 +1,1790 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu – La Cantine</title>
+  <script>(function(){var t=localStorage.getItem("lc_theme");if(t)document.documentElement.setAttribute("data-theme",t);})();</script>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <link rel="stylesheet" href="../css/menu.css"/>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a href="../index.html" class="logo"><span class="la">La </span><span class="name">Cantine</span></a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="../index.html" data-i18n="nav.home">Accueil</a></li>
+        <li><a href="menu.html" class="active" data-i18n="nav.menu">Menu</a></li>
+        <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        <li><a href="menu.html" class="nav-cta" data-i18n="nav.order">Commander</a></li>
+      </ul>
+    </nav>
+    <div class="header-controls">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <span class="icon-dark"><span class="material-icons-round">dark_mode</span></span>
+        <span class="icon-light"><span class="material-icons-round">light_mode</span></span>
+      </button>
+      <button class="hamburger" aria-label="Menu" id="burger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-nav" id="mobileNav">
+  <a href="../index.html" data-i18n="nav.home">Accueil</a>
+  <a href="menu.html" data-i18n="nav.menu">Menu</a>
+  <a href="about.html" data-i18n="nav.about">À propos</a>
+  <a href="contact.html" data-i18n="nav.contact">Contact</a>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="section-wrap">
+    <span class="section-label">La Cantine</span>
+    <h1 class="section-title">Notre <span data-i18n="nav.menu">Menu</span></h1>
+    <p class="page-hero-sub">Une carte généreuse, des recettes maison, des prix accessibles.</p>
+  </div>
+</div>
+
+<!-- CATEGORY TABS -->
+<div class="menu-tabs-wrap" id="menuTabsWrap">
+  <div class="section-wrap">
+    <div class="menu-tabs" id="menuTabs">
+      <!-- SECTION TUNISIENNE EN PREMIER -->
+      <button class="tab-btn active" data-cat="tunisie"><span class="material-icons-round tab-icon">restaurant</span>Tunisienne</button>
+      <button class="tab-btn" data-cat="pizzas"><span class="material-icons-round tk-icon">local_pizza</span>Pizzas</button>
+      <button class="tab-btn" data-cat="tacos"><span class="material-icons-round tk-icon">lunch_dining</span>Tacos</button>
+      <button class="tab-btn" data-cat="burgers"><span class="material-icons-round tk-icon">lunch_dining</span>Burgers</button>
+      <button class="tab-btn" data-cat="paninis"><span class="material-icons-round tk-icon">bakery_dining</span>Paninis</button>
+      <button class="tab-btn" data-cat="sandwichs"><span class="material-icons-round tk-icon">kebab_dining</span>Sandwichs</button>
+      <button class="tab-btn" data-cat="pates"><span class="material-icons-round tk-icon">ramen_dining</span>Pâtes</button>
+      <button class="tab-btn" data-cat="ojjas"><span class="material-icons-round tk-icon">egg</span>Ojjas</button>
+      <button class="tab-btn" data-cat="assiettes"><span class="material-icons-round tab-icon">restaurant</span>Assiettes</button>
+      <button class="tab-btn" data-cat="desserts"><span class="material-icons-round tk-icon">icecream</span>Desserts</button>
+      <button class="tab-btn" data-cat="supplements"><span class="material-icons-round tab-icon">add_circle_outline</span>Suppléments</button>
+    </div>
+  </div>
+</div>
+
+<!-- MENU CONTENT -->
+<main class="menu-main">
+  <div class="section-wrap">
+
+    <!-- ===== SPÉCIALITÉS TUNISIENNES ===== -->
+    <div class="menu-panel active" id="panel-tunisie">
+      <div class="panel-header">
+        <div>
+          <span class="section-label">Cuisine du terroir</span>
+          <h2 class="section-title">Spécialités <span>Tunisiennes</span></h2>
+        </div>
+        <div class="panel-info">
+          <div class="promo-tag" style="font-size:0.82rem; padding:0.5rem 1rem;">
+            🇹🇳 Recettes authentiques, préparées maison
+          </div>
+        </div>
+      </div>
+
+      <h3 class="sub-category">Entrées & Plats</h3>
+      <div class="items-grid">
+
+        <div class="item-card">
+          <div class="item-img">
+            <img src="../images/tunisia-brik.jpeg" alt="Brik" onerror="tryNextExt(this,'tunisia-brik')">
+          </div>
+          <div class="item-body">
+            <div class="item-name">Brik</div>
+            <div class="item-desc">Feuille de brik farcie à l'œuf, thon, câpres et persil, frite à la perfection</div>
+          </div>
+          <div class="item-footer"><span class="item-price">2€</span></div>
+        </div>
+
+        <div class="item-card">
+          <div class="item-img">
+            <img src="../images/tunisia-chappati.jpeg" alt="Chappati" onerror="tryNextExt(this,'tunisia-chappati')">
+          </div>
+          <div class="item-body">
+            <div class="item-name">Chappati</div>
+            <div class="item-desc">Pain plat tunisien grillé, garni selon la spécialité du jour</div>
+          </div>
+          <div class="item-footer"><span class="item-price">5€</span></div>
+        </div>
+
+        <div class="item-card">
+          <div class="item-img">
+            <img src="../images/tunisia-fricasse.jpeg" alt="Fricassé" onerror="tryNextExt(this,'tunisia-fricasse')">
+          </div>
+          <div class="item-body">
+            <div class="item-name">Fricassé</div>
+            <div class="item-desc">Petit pain frit garni de thon, harissa, olives, câpres et pomme de terre</div>
+          </div>
+          <div class="item-footer"><span class="item-price">2.50€</span></div>
+        </div>
+
+        <div class="item-card">
+          <div class="item-img">
+            <img src="../images/tunisia-mechwia.jpeg" alt="Mechwia" onerror="tryNextExt(this,'tunisia-mechwia')">
+          </div>
+          <div class="item-body">
+            <div class="item-name">Salade Mechwia</div>
+            <div class="item-desc">Salade grillée de poivrons, tomates et piments, assaisonnée à l'huile d'olive</div>
+          </div>
+          <div class="item-footer"><span class="item-price">5€</span></div>
+        </div>
+
+        <div class="item-card">
+          <div class="item-img">
+            <img src="../images/tunisia-jolbena.jpeg" alt="Jolbena" onerror="tryNextExt(this,'tunisia-jolbena')">
+          </div>
+          <div class="item-body">
+            <div class="item-name">Jolbena</div>
+            <div class="item-desc">Ragoût de petits pois à la tunisienne, viande et épices</div>
+          </div>
+          <div class="item-footer"><span class="item-price">7€</span></div>
+        </div>
+
+        <div class="item-card">
+          <div class="item-img">
+            <img src="../images/tunisia-kamounia.jpeg" alt="Kamounia" onerror="tryNextExt(this,'tunisia-kamounia')">
+          </div>
+          <div class="item-body">
+            <div class="item-name">Kamounia</div>
+            <div class="item-desc">Ragoût de foie ou bœuf au cumin, sauce épicée maison</div>
+          </div>
+          <div class="item-footer"><span class="item-price">7€</span></div>
+        </div>
+
+        <div class="item-card">
+          <div class="item-img">
+            <img src="../images/tunisia-mloukhia.jpeg" alt="Mloukhia" onerror="tryNextExt(this,'tunisia-mloukhia')">
+          </div>
+          <div class="item-body">
+            <div class="item-name">Mloukhia</div>
+            <div class="item-desc">Plat traditionnel à base de feuilles de corète mijotées avec de la viande</div>
+          </div>
+          <div class="item-footer"><span class="item-price">7€</span></div>
+        </div>
+
+        <div class="item-card">
+          <div class="item-img">
+            <img src="../images/tunisia-makrouna.jpeg" alt="Makrouna" onerror="tryNextExt(this,'tunisia-makrouna')">
+          </div>
+          <div class="item-body">
+            <div class="item-name">Makrouna (Pâtes Tunisiennes)</div>
+            <div class="item-desc">Pâtes tunisiennes à la sauce tomate épicée et viande</div>
+          </div>
+          <div class="item-footer"><span class="item-price">7€</span></div>
+        </div>
+
+        <div class="item-card">
+          <div class="item-img">
+            <img src="../images/tunisia-tajin.jpeg" alt="Tajin Tunisien" onerror="tryNextExt(this,'tunisia-tajin')">
+          </div>
+          <div class="item-body">
+            <div class="item-name">Tajin Tunisien</div>
+            <div class="item-desc">Gratin tunisien à base d'œufs, viande hachée, fromage et épices (différent du tajin marocain)</div>
+          </div>
+          <div class="item-footer"><span class="item-price">2€</span></div>
+        </div>
+
+        <div class="item-card">
+          <div class="item-img">
+            <img src="../images/tunisia-riz.jpeg" alt="Riz Tunisien" onerror="tryNextExt(this,'tunisia-riz')">
+          </div>
+          <div class="item-body">
+            <div class="item-name">Riz Tunisien</div>
+            <div class="item-desc">Riz cuisiné à la tunisienne, sauce tomate épicée et légumes</div>
+          </div>
+          <div class="item-footer"><span class="item-price">7€</span></div>
+        </div>
+        <div class="item-card">
+          <div class="item-img">
+            <img src="../images/tunisia-lablebi-tunisien.jpg" alt="Riz Tunisien" onerror="tryNextExt(this,'tunisia-riz')">
+          </div>
+          <div class="item-body">
+            <div class="item-name">Lablebi Tunisien</div>
+            <div class="item-desc">soupe chaude et réconfortante à base de pois chiches mijotés, servie sur des morceaux de pain rassis et généreusement assaisonnée</div>
+          </div>
+          <div class="item-footer"><span class="item-price">5€</span></div>
+        </div>
+
+        <div class="item-card featured">
+          <div class="item-img">
+            <img src="../images/tunisia-couscous.jpeg" alt="Couscous" onerror="tryNextExt(this,'tunisia-couscous')">
+          </div>
+          <div class="item-body">
+            <div class="item-name">Couscous Poulet</div>
+            <div class="item-desc">Le grand classique — semoule fine, légumes mijotés, viande au choix, bouillon parfumé</div>
+          </div>
+          <div class="item-footer"><span class="item-price">8€</span></div>
+        </div>
+
+      </div>
+    </div><!-- /panel-tunisie -->
+
+    <!-- ===== PIZZAS ===== -->
+    <div class="menu-panel" id="panel-pizzas">
+      <div class="panel-header">
+        <div>
+          <span class="section-label">Nos spécialités</span>
+          <h2 class="section-title">Nos <span>Pizzas</span></h2>
+        </div>
+        <div class="panel-info">
+          <div class="size-row">
+            <div class="size-chip"><span class="size-cm">31 cm</span><span class="size-name">Moyenne</span><span class="size-price">6€</span></div>
+            <div class="size-chip"><span class="size-cm">40 cm</span><span class="size-name">Grande</span><span class="size-price">10€</span></div>
+            <div class="size-chip accent"><span class="size-cm">50 cm</span><span class="size-name">Géante</span><span class="size-price">15€</span></div>
+          </div>
+          <div class="promo-tag">🎁 3 pizzas moyennes à partir de 15€</div>
+        </div>
+      </div>
+
+      <h3 class="sub-category">Sauce tomate</h3>
+      <div class="items-grid">
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Marguerita</div>
+            <div class="item-desc">Sauce tomate, mozzarella</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Végétarienne</div>
+            <div class="item-desc">Sauce tomate, mozzarella, poivrons, champignons, olives</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Kefta</div>
+            <div class="item-desc">Sauce tomate, mozzarella, viande hachée, pomme de terre, oignons</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Reine</div>
+            <div class="item-desc">Sauce tomate, mozzarella, champignons, jambon</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Campione</div>
+            <div class="item-desc">Sauce tomate, mozzarella, viande hachée, champignons, œuf</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Thonata</div>
+            <div class="item-desc">Sauce tomate, mozzarella, thon, olives</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">4 Fromages</div>
+            <div class="item-desc">Sauce tomate, mozzarella, emmental, chèvre, bleu</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Orientale</div>
+            <div class="item-desc">Sauce tomate, mozzarella, merguez, poivrons</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Océane</div>
+            <div class="item-desc">Sauce tomate, mozzarella, fruits de mer, olives</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Chicken</div>
+            <div class="item-desc">Sauce tomate, mozzarella, poulet, oignons, olives</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Napolitaine</div>
+            <div class="item-desc">Sauce tomate, mozzarella, anchois, câpres</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Chorizo</div>
+            <div class="item-desc">Sauce tomate, mozzarella, chorizo, olives</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Norvégienne</div>
+            <div class="item-desc">Sauce tomate, mozzarella, saumon</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Kebab</div>
+            <div class="item-desc">Sauce tomate, mozzarella, viande kebab, poivrons</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Calzone</div>
+            <div class="item-desc">Sauce tomate, mozzarella, jambon ou thon, œuf</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="sub-category">Crème fraîche</h3>
+      <div class="items-grid">
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Boursin</div>
+            <div class="item-desc">Crème fraîche, mozzarella, lardons, oignons, boursin</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Chef</div>
+            <div class="item-desc">Crème fraîche, mozzarella, viande hachée, chèvre</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Milano</div>
+            <div class="item-desc">Crème fraîche, mozzarella, lardons, oignons, chèvre</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Fermière</div>
+            <div class="item-desc">Crème fraîche, mozzarella, pomme de terre, poulet, crème</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Chèvre Miel</div>
+            <div class="item-desc">Crème fraîche, mozzarella, chèvre, miel</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Boisée</div>
+            <div class="item-desc">Crème fraîche, mozzarella, poulet, poivrons, sauce gruyère</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Savoyarde</div>
+            <div class="item-desc">Crème fraîche, pomme de terre, lardons</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            <span class="item-price-alt">10€ · 15€</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== TACOS ===== -->
+    <div class="menu-panel" id="panel-tacos">
+      <div class="panel-header">
+        <div>
+          <span class="section-label">Garnis avec sauce fromagère</span>
+          <h2 class="section-title">Nos <span>Tacos</span></h2>
+        </div>
+      </div>
+
+      <h3 class="sub-category">Taille à composer</h3>
+      <div class="items-grid size-grid">
+        <div class="item-card featured">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🌯</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Simple</div>
+            <div class="item-desc">1 viande · Sauces au choix</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+        <div class="item-card featured">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🌯</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Double</div>
+            <div class="item-desc">2 viandes · Sauces au choix</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">9€</span>
+            
+          </div>
+        </div>
+        <div class="item-card featured">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🌯</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Maxi</div>
+            <div class="item-desc">3 viandes · Sauces au choix</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">11€</span>
+            
+          </div>
+        </div>
+      </div>
+
+      <h3 class="sub-category">Tacos signature <span class="sub-badge">+ Menu = 7€</span></h3>
+      <div class="items-grid">
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🌯</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Le Classico</div>
+            <div class="item-desc">Viande au choix, crudités, sauce au choix, frites</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">5€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🌯</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Le Maxi</div>
+            <div class="item-desc">Double viande au choix, crudités, sauce au choix, frites</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🌯</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">4 Fromages</div>
+            <div class="item-desc">Viande au choix, emmental, vache qui rit, mozzarella, chèvre, frites</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🌯</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Oriental</div>
+            <div class="item-desc">Viande hachée fraîche, vache qui rit, cheddar, frites, sauce au choix</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🌯</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Hannibal</div>
+            <div class="item-desc">Poulet français, vache qui rit, salade méchoui, sauce au choix</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+      </div>
+
+      <h3 class="sub-category">Tacos Gratinés</h3>
+      <div class="items-grid">
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🧀</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Le Croustillant</div>
+            <div class="item-desc">Viande au choix, crudités, sauce, frites, gratiné gruyère</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🧀</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Taco Cheddar</div>
+            <div class="item-desc">Viande au choix, sauce, frites, gratiné cheddar</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🧀</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Le Chèvre</div>
+            <div class="item-desc">Viande au choix, chèvre, crudités, sauce, frites, gratiné chèvre</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🧀</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Le Tartare</div>
+            <div class="item-desc">Viande au choix, boursin, crudités, sauce, frites, gratiné boursin</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🧀</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Le Savoyard</div>
+            <div class="item-desc">Viande au choix, lardons, raclette, crudités, frites, gratiné</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🧀</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Le Chèvre Miel</div>
+            <div class="item-desc">Viande au choix, chèvre, crudités, frites, gratiné chèvre et lardons</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== BURGERS ===== -->
+    <div class="menu-panel" id="panel-burgers">
+      <div class="panel-header">
+        <div>
+          <span class="section-label">Burger + Menu = +1,50€</span>
+          <h2 class="section-title">Nos <span>Burgers</span></h2>
+        </div>
+      </div>
+      <div class="items-grid">
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍔</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Cheeseburger</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍔</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Maxi</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍔</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Fish</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍔</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Baps</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍔</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Chicken</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍔</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Croque-monsieur</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">2€</span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PANINIS ===== -->
+    <div class="menu-panel" id="panel-paninis">
+      <div class="panel-header">
+        <div>
+          <span class="section-label">Chauds & croustillants</span>
+          <h2 class="section-title">Nos <span>Paninis</span></h2>
+        </div>
+      </div>
+      <div class="items-grid">
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🥖</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">4 Fromages</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">4€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🥖</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Thon</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">4€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🥖</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Jambon</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">4€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🥖</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Poulet</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">4€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🥖</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Saumon</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">4,50€</span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== SANDWICHS ===== -->
+    <div class="menu-panel" id="panel-sandwichs">
+      <div class="panel-header">
+        <div>
+          <span class="section-label">Sandwich + Menu = 7€</span>
+          <h2 class="section-title">Nos <span>Sandwichs</span></h2>
+        </div>
+      </div>
+      <div class="items-grid">
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🥙</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Sandwich Kefta</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">5€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🥙</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Sandwich Tunisien</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">5€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🥙</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Sandwich Escalope</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">5€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🥙</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Sandwich Kebab</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">5€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🥙</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Sandwich Merguez</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">5€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🥙</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Sandwich Frites Omelette</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">5€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🥙</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Sandwich Steak</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">5€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🥙</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Baguette Farcie</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PÂTES ===== -->
+    <div class="menu-panel" id="panel-pates">
+      <div class="panel-header">
+        <div>
+          <span class="section-label">Généreuses & savoureuses</span>
+          <h2 class="section-title">Nos <span>Pâtes</span></h2>
+        </div>
+      </div>
+      <div class="items-grid">
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍝</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Pâtes Poulet</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍝</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Pâtes Poulet Champignons</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍝</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Pâtes Carbonara</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍝</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Pâtes Bolognaise</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍝</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Pâtes Saumon</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍝</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Pâtes Fruits de Mer</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍝</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Pâtes 4 Fromages</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== OJJAS ===== -->
+    <div class="menu-panel" id="panel-ojjas">
+      <div class="panel-header">
+        <div>
+          <span class="section-label">Spécialités maison</span>
+          <h2 class="section-title">Nos <span>Ojjas</span></h2>
+        </div>
+      </div>
+      <div class="items-grid">
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍳</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Ojja Nature</div>
+            <div class="item-desc">Œufs, tomates, piments, épices tunisiennes</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍳</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Ojja Merguez</div>
+            <div class="item-desc">Œufs, tomates, merguez, épices</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍳</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Ojja Escalope</div>
+            <div class="item-desc">Œufs, tomates, escalope, épices</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍳</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Ojja Fruits de Mer</div>
+            <div class="item-desc">Œufs, tomates, fruits de mer, épices</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">7€</span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== ASSIETTES ===== -->
+    <div class="menu-panel" id="panel-assiettes">
+      <div class="panel-header">
+        <div>
+          <span class="section-label">Copieuses & équilibrées</span>
+          <h2 class="section-title">Nos <span>Assiettes</span></h2>
+        </div>
+      </div>
+      <div class="items-grid">
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍽️</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Assiette Steak</div>
+            <div class="item-desc">Steak, frites, salade, sauce</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">8€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍽️</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Assiette Tunisienne</div>
+            <div class="item-desc">Spécialités tunisiennes, frites, salade</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">8€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍽️</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Assiette Kefta</div>
+            <div class="item-desc">Kefta maison, frites, salade</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">8€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍽️</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Assiette Merguez</div>
+            <div class="item-desc">Merguez grillées, frites, salade</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">8€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍽️</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Assiette Kebab</div>
+            <div class="item-desc">Viande kebab, frites, salade, sauce</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">9€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍽️</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Assiette Escalope</div>
+            <div class="item-desc">Escalope panée, frites, salade</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">9€</span>
+            
+          </div>
+        </div>
+      </div>
+
+      <h3 class="sub-category">Menus spéciaux</h3>
+      <div class="items-grid">
+        <div class="item-card featured">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">👶</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Menu Enfant</div>
+            <div class="item-desc">Cheese ou tenders, nuggets, caprisun, frites + gourmandise (cornet)</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">5€</span>
+            
+          </div>
+        </div>
+        <div class="item-card featured">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🎓</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Menu Étudiant</div>
+            <div class="item-desc">Tacos / Frites / Boisson – Cheese ou tenders, nuggets, frites + gourmandise</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">6€</span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== DESSERTS ===== -->
+    <div class="menu-panel" id="panel-desserts">
+      <div class="panel-header">
+        <div>
+          <span class="section-label">La touche sucrée</span>
+          <h2 class="section-title">Nos <span>Desserts</span></h2>
+        </div>
+      </div>
+      <div class="items-grid">
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍫</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Barres chocolatées</div>
+            <div class="item-desc">Oreo, Crunch, M&M's, KitKat, Daim, Kinder, Bueno, Maltesers, Nuts, Snickers, Bounty</div>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">1€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🥤</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Milkshake</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">4€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">☕</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Tiramisu</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">2,50€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🥧</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Tarte au Daim</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">2,50€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🥧</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Tarte</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">2,50€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍦</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Glace</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">3€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🧊</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Mister Freeze</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">1€</span>
+            
+          </div>
+        </div>
+        <div class="item-card ">
+          <div class="item-img">
+            <div class="item-img-placeholder">
+              <span class="material-icons-round ph-icon">🍨</span>
+              <span class="ph-label">Photo à venir</span>
+            </div>
+          </div>
+          <div class="item-body">
+            <div class="item-name">Glace Pot</div>
+            
+          </div>
+          <div class="item-footer">
+            <span class="item-price">5€</span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== SUPPLÉMENTS ===== -->
+    <div class="menu-panel" id="panel-supplements">
+      <div class="panel-header">
+        <div>
+          <span class="section-label">Personnalisez votre plat</span>
+          <h2 class="section-title">Nos <span>Suppléments</span></h2>
+        </div>
+      </div>
+
+      <h3 class="sub-category">Wings <span class="sub-badge">Poulet croustillant</span></h3>
+      <div class="suppl-grid wings-grid">
+        <div class="suppl-item"><span>x4 Wings</span><span class="s-price">4€</span></div>
+        <div class="suppl-item"><span>x8 Wings</span><span class="s-price">7€</span></div>
+        <div class="suppl-item"><span>x16 Wings</span><span class="s-price">11€</span></div>
+      </div>
+
+      <h3 class="sub-category">Garnitures</h3>
+      <div class="suppl-grid">
+        <div class="suppl-item"><span>Oignons crispys</span><span class="s-price">+0,50€</span></div>
+        <div class="suppl-item"><span>Tomate</span><span class="s-price">+0,50€</span></div>
+        <div class="suppl-item"><span>Salade</span><span class="s-price">+0,50€</span></div>
+        <div class="suppl-item"><span>Jalapeños</span><span class="s-price">+0,50€</span></div>
+        <div class="suppl-item"><span>Rings</span><span class="s-price">+1€</span></div>
+        <div class="suppl-item"><span>Olives</span><span class="s-price">+1€</span></div>
+        <div class="suppl-item"><span>Lardons</span><span class="s-price">+1€</span></div>
+        <div class="suppl-item"><span>Bacon</span><span class="s-price">+1,50€</span></div>
+      </div>
+
+      <h3 class="sub-category">Gratinage fromages</h3>
+      <div class="suppl-grid">
+        <div class="suppl-item"><span>Chèvre Miel</span><span class="s-price">+2€</span></div>
+        <div class="suppl-item"><span>Mozza Chorizo</span><span class="s-price">+2€</span></div>
+        <div class="suppl-item"><span>Raclette</span><span class="s-price">+2€</span></div>
+        <div class="suppl-item"><span>Boursin</span><span class="s-price">+2€</span></div>
+        <div class="suppl-item"><span>Cheddar</span><span class="s-price">+2€</span></div>
+      </div>
+
+      <h3 class="sub-category">Viandes</h3>
+      <div class="suppl-grid">
+        <div class="suppl-item"><span>Steak</span><span class="s-price">+1€</span></div>
+        <div class="suppl-item"><span>Grec</span><span class="s-price">+1€</span></div>
+        <div class="suppl-item"><span>Merguez</span><span class="s-price">+1€</span></div>
+        <div class="suppl-item"><span>Cordon Bleu</span><span class="s-price">+1€</span></div>
+        <div class="suppl-item"><span>Nuggets</span><span class="s-price">+1€</span></div>
+        <div class="suppl-item"><span>Escalope</span><span class="s-price">+1€</span></div>
+        <div class="suppl-item"><span>Tenders</span><span class="s-price">+1€</span></div>
+        <div class="suppl-item"><span>Poulet pané</span><span class="s-price">+1€</span></div>
+        <div class="suppl-item"><span>Chicken Curry</span><span class="s-price">+1€</span></div>
+      </div>
+
+      <h3 class="sub-category">Sauces <span class="sub-badge">Incluses</span></h3>
+      <div class="suppl-grid sauces">
+        <div class="suppl-item sauce"><span>Algérienne</span></div>
+        <div class="suppl-item sauce"><span>Blanche</span></div>
+        <div class="suppl-item sauce"><span>Mayonnaise</span></div>
+        <div class="suppl-item sauce"><span>Chili thaï</span></div>
+        <div class="suppl-item sauce"><span>Barbecue</span></div>
+        <div class="suppl-item sauce"><span>Andalouse</span></div>
+        <div class="suppl-item sauce"><span>Ketchup</span></div>
+        <div class="suppl-item sauce"><span>Poivre</span></div>
+        <div class="suppl-item sauce"><span>Curry</span></div>
+        <div class="suppl-item sauce"><span>Harissa</span></div>
+        <div class="suppl-item sauce"><span>Samouraï</span></div>
+        <div class="suppl-item sauce"><span>Moutarde</span></div>
+        <div class="suppl-item sauce"><span>Burger</span></div>
+        <div class="suppl-item sauce"><span>Tartare</span></div>
+      </div>
+    </div>
+
+  </div><!-- /section-wrap -->
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="logo"><span class="la">La </span><span class="name">Cantine</span></div>
+      <p>Une cuisine généreuse au cœur de Chalon-sur-Saône.</p>
+      <div class="delivery-pills" style="margin-top:1.2rem;">
+        <span class="delivery-pill">Deliveroo</span>
+        <span class="delivery-pill">Uber Eats</span>
+        <span class="delivery-pill">Just Eat</span>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <a href="../index.html" data-i18n="nav.home">Accueil</a>
+      <a href="menu.html" data-i18n="nav.menu">Menu</a>
+      <a href="about.html" data-i18n="nav.about">À propos</a>
+      <a href="contact.html" data-i18n="nav.contact">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Horaires</h4>
+      <p>Tous les jours</p>
+      <p>07h00 – 04h00</p>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="nav.contact">Contact</h4>
+      <p>53 Av. Boucicaut<br>71100 Chalon-sur-Saône</p>
+      <a href="tel:0956640657">09 566 406 57</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 La Cantine – Chalon-sur-Saône</span>
+    <span>Tous droits réservés</span>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script src="../js/i18n.js"></script>
+<script src="../js/menu.js"></script>
+</body>
+</html>
